@@ -2,7 +2,7 @@
 
 An end-to-end FP&A project on Uber Technologies. It covers SEC data extraction, a driver-based Excel forecast and DCF valuation, Monte Carlo stress testing, an automated Python pipeline that pulls live fuel-price and weather data, and a Streamlit dashboard that flags margin risk.
 
-![Executive margin-at-risk view](docs/images/dashboard_executive.png)
+![Executive margin-at-risk view](dashboard/01_executive.png)
 
 > **Disclaimer.** This is an independent educational project. It is not affiliated with or endorsed by Uber Technologies, Inc. All Q4 2026 figures are **modelled estimates**, and the 12.30% "benchmark" is the model's own base case, not Uber's budget or guidance. Nothing here is investment advice.
 
@@ -68,6 +68,22 @@ Scenario checks (reconciled to the Excel model):
 
 ---
 
+## Dashboard
+
+| Scenario lab | External indicators |
+|---|---|
+| ![Scenario lab](dashboard/02_scenario_lab.png) | ![External indicators](dashboard/03_external_indicators.png) |
+
+| Alert history | 
+|---|
+| ![Alert history](dashboard/04_alert_history.png) | 
+
+---
+
+
+```
+
+---
 
 ## Run it
 
